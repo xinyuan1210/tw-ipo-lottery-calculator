@@ -2,7 +2,7 @@
 
 A free, lightweight **Python & Streamlit** calculator for **Taiwan stock IPO public subscriptions (台股公開申購)** — computing price spread, required capital lockup, transaction fees/taxes, expected value (EV), and break-even win rate.
 
-> This is the **open Lite version** inspired by my commercial Excel tool. The paid Excel workbook (multi-IPO tracker & historical logs) is **not** included in this repository — see the Gumroad link below.
+> This is the **open Lite version** inspired by my commercial Excel tool. The paid Excel workbook (multi-IPO tracker & historical logs) is **not** included in this repository.
 
 ---
 
@@ -48,10 +48,5 @@ streamlit run app.py
 ```bash
 python -m unittest discover -s tests -v
 ```
-
-### Full Excel Version & Screenshots
-
-- **Full Excel Tool (Gumroad):** *\[Add Gumroad product URL\]*
-- **Screenshots:** Place UI screenshots under `assets/` (e.g., `assets/app-preview.png`) and link them here.
 
 *Disclaimer: For educational and analytical use only. Does not constitute investment advice.*

@@ -76,7 +76,3 @@ if submitted:
     else:
         st.warning("在此假設下，期望值為負，建議再確認市價折價空間或中籤率假設。")
 
-st.divider()
-st.markdown(
-    "需要完整的 **Excel 多檔追蹤與歷史紀錄版**？歡迎前往我的 Gumroad 賣場查看：`[Add Gumroad URL here]`。"
-)
